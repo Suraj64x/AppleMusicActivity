@@ -5,7 +5,7 @@ using System.Net.Http;
 
 namespace iMusicActivity {
     public static class Constants {
-        public const string AppVersion = "2.4.0";
+        public const string AppVersion = "2.5.0";
         public static string ProgramVersionBase => $"v{AppVersion}"; 
 #if DEBUG
         public static string ProgramVersion = $"{ProgramVersionBase}-dev";
