@@ -11,7 +11,7 @@ into Discord Rich Presence, synced lyrics, and Last.fm / ListenBrainz scrobbles.
 
 <br>
 
-<a href="https://github.com/Suraj64x/AppleMusicActivity/releases/latest/download/iMusicActivity.exe"><img src="https://img.shields.io/badge/Download_for_Windows-FF2E6E?style=for-the-badge&logo=windows11&logoColor=white" alt="Download for Windows"></a>
+<a href="https://github.com/Suraj64x/AppleMusicActivity/releases/latest/download/iMusicActivity.exe"><img src="https://img.shields.io/badge/Download_for_Windows-2747F5?style=for-the-badge&logo=windows11&logoColor=white" alt="Download for Windows"></a>
 <a href="https://github.com/Suraj64x/AppleMusicActivity/releases"><img src="https://img.shields.io/github/v/release/Suraj64x/AppleMusicActivity?style=for-the-badge&label=release&color=18181B" alt="Latest release"></a>
 
 <img src="https://img.shields.io/badge/Windows_11-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 11">
